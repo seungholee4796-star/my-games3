@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RETRO ARCADE COLLECTION (PC & 모바일 겸용)</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: radial-gradient(circle at top, #121b3a 0%, #050712 100%);
+    color: #ffffff;
+    font-family: 'Pretendard', 'Malgun Gothic', sans-serif;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 32px 16px;
+  }
+  header {
+    text-align: center;
+    margin-bottom: 36px;
+  }
+  h1 {
+    font-family: 'Courier New', monospace;
+    font-size: 2.3rem;
+    color: #00ffcc;
+    text-shadow: 0 0 16px rgba(0, 255, 204, 0.45);
+    margin-bottom: 8px;
+  }
+  p.sub {
+    color: #9fb6d9;
+    font-size: 0.98rem;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 24px;
+    max-width: 780px;
+    width: 100%;
+  }
+  .card {
+    background: rgba(16, 25, 52, 0.88);
+    border: 1px solid #2b427a;
+    border-radius: 14px;
+    padding: 26px 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+  }
+  .card:hover {
+    transform: translateY(-5px);
+    border-color: #00ffcc;
+    box-shadow: 0 10px 26px rgba(0, 255, 204, 0.22);
+  }
+  .tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+    width: fit-content;
+    background: rgba(0, 216, 255, 0.18);
+    color: #00e5ff;
+    border: 1px solid #00e5ff;
+  }
+  .card h2 {
+    font-size: 1.35rem;
+    margin-bottom: 10px;
+  }
+  .card p {
+    color: #b8c9e6;
+    font-size: 0.92rem;
+    line-height: 1.55;
+    margin-bottom: 22px;
+  }
+  .btn {
+    display: block;
+    text-align: center;
+    background: #00ffcc;
+    color: #040712;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 13px;
+    border-radius: 8px;
+    font-size: 1rem;
+  }
+  .btn:hover { background: #66ffe0; }
+  footer {
+    margin-top: 38px;
+    color: #6c82a8;
+    font-size: 0.85rem;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+  <header>
+    <h1>🕹️ RETRO ARCADE ZONE</h1>
+    <p class="sub">PC 키보드/마우스 & 스마트폰 터치 완벽 지원 (1~10단계)</p>
+  </header>
+
+  <main class="grid">
+    <div class="card">
+      <div>
+        <span class="tag">1981 CLASSIC DOT · STAGE 1~10</span>
+        <h2>1. 갤러그 클래식 (Galaga Classic)</h2>
+        <p>원작 오락실 도트 그래픽과 사운드를 그대로 재현한 우주 슈팅 게임입니다. 1단계부터 10단계 최종 결전까지 단계별 난이도에 도전하세요.</p>
+      </div>
+      <a href="galaga_classic_10stages.html" class="btn">▶ 갤러그 실행하기</a>
+    </div>
+
+    <div class="card">
+      <div>
+        <span class="tag">NEON BRICK BREAKER · STAGE 1~10</span>
+        <h2>2. 네온 벽돌깨기 (Arkanoid Neon)</h2>
+        <p>폭탄 블록, 강철 벽과 6가지 파워업(확장·멀티볼·레이저·파워볼 등)이 등장하는 10단계 스테이지 벽돌깨기 게임입니다.</p>
+      </div>
+      <a href="arkanoid_neon_10stages.html" class="btn">▶ 벽돌깨기 실행하기</a>
+    </div>
+  </main>
+
+  <footer>
+    PC에서는 F키로 전체화면 전환이 가능하며, 휴대폰에서는 하단 터치 패드 및 드래그로 조작할 수 있습니다.
+  </footer>
+</body>
+</html>
